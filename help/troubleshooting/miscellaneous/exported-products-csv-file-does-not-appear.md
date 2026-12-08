@@ -47,7 +47,7 @@ ht-degree: 0%
 
    ![magento_export_products_2.3.4.png](assets/magento_export_products_2.3.4.png)
 
-1. 选择
+1. Select
    * **实体类型**：要导出的实体
    * **导出文件格式**： *CSV*
    * **字段存储模块**：保持未选中状态。
